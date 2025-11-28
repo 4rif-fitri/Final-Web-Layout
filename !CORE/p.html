@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: monospace;
+      }
+      section {
+        background-color: lightgoldenrodyellow;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+      }
+      .event_container {
+        height: 23rem;
+        width: 100%;
+        overflow: hidden;
+        /* background-color: lightslategray; */
+      }
+      .event_warrper {
+        display: flex;
+        height: 100%;
+        /* transform: translate(-100%); */
+      }
+      .event_slide {
+        height: 100%;
+        min-width: calc(100% / 3);
+        /* background-color: #fff;*/
+        /* border: 1px solid black; */
+        display: flex;
+        justify-content: center;
+      }
+      .slide {
+        height: 360px;
+        width: 280px;
+        background-color: yellow;
+        box-shadow: 9px 9px 0px black;
+        border: 3px solid black;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+      }
+      .event_more {
+        height: 100%;
+        display: none;
+        color: #fff;
+        background-color: rgba(0, 0, 0, 0.8);
+        /* display: flex; */
+        align-items: center;
+        justify-content: center;
+      }
+      .event_dec {
+        background-color: rgba(0, 0, 0, 0.8);
+        /* height: 25%; */
+        color: #fff;
+        padding: 1rem;
+        position: absolute;
+        bottom: 0;
+      }
+      .slide:hover > .event_more {
+        display: flex;
+      }
+      button {
+        margin-top: 1rem;
+        width: 5rem;
+        height: 2rem;
+        background: blue;
+        color: #fff;
+        border: none;
+        border-radius: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <div class="event_container">
+			<i>&#8592;</i>
+        <div class="event_warrper">
+          <div class="event_slide">
+            <div
+              class="slide"
+              style="background-image: url(./images/sabah1.jpg)"
+            >
+              <div class="event_more">
+                <div>
+                  <h3>Read More</h3>
+                  <button>Read</button>
+                </div>
+              </div>
+              <div class="event_dec">
+                <h3>
+                  Malaysia International Automotive & Parts Exhibition 2023
+                </h3>
+                <p>Thu, 16/11/2023, Selangor</p>
+              </div>
+            </div>
+          </div>
+          <div class="event_slide">
+            <div
+              class="slide"
+              style="background-image: url(./images/polis1.jpg)"
+            >
+              <div class="event_more">
+                <div>
+                  <h3>Read More</h3>
+                  <button>Read</button>
+                </div>
+              </div>
+              <div class="event_dec">
+                <h3>
+                  Malaysia International Automotive & Parts Exhibition 2023
+                </h3>
+                <p>Thu, 16/11/2023, Selangor</p>
+              </div>
+            </div>
+          </div>
+          <div class="event_slide">
+            <div
+              class="slide"
+              style="background-image: url(./images/perak1.jpg)"
+            >
+              <div class="event_more">
+                <div>
+                  <h3>Read More</h3>
+                  <button>Read</button>
+                </div>
+              </div>
+              <div class="event_dec">
+                <h3>
+                  Malaysia International Automotive & Parts Exhibition 2023
+                </h3>
+                <p>Thu, 16/11/2023, Selangor</p>
+              </div>
+            </div>
+          </div>
+          <div class="event_slide">
+            <div
+              class="slide"
+              style="background-image: url(./images/utm1.jpg)"
+            >
+              <div class="event_more">
+                <div>
+                  <h3>Read More</h3>
+                  <button>Read</button>
+                </div>
+              </div>
+              <div class="event_dec">
+                <h3>
+                  Malaysia International Automotive & Parts Exhibition 2023
+                </h3>
+                <p>Thu, 16/11/2023, Selangor</p>
+              </div>
+            </div>
+          </div>
+          <div class="event_slide">
+            <div
+              class="slide"
+              style="background-image: url(./images/utm1.jpg)"
+            >
+              <div class="event_more">
+                <div>
+                  <h3>Read More</h3>
+                  <button>Read</button>
+                </div>
+              </div>
+              <div class="event_dec">
+                <h3>
+                  Malaysia International Automotive & Parts Exhibition 2023
+                </h3>
+                <p>Thu, 16/11/2023, Selangor</p>
+              </div>
+            </div>
+          </div>
+          <div class="event_slide">
+            <div
+              class="slide"
+              style="background-image: url(./images/miapex1.jpg)"
+            >
+              <div class="event_more">
+                <div>
+                  <h3>Read More</h3>
+                  <button>Read</button>
+                </div>
+              </div>
+              <div class="event_dec">
+                <h3>
+                  Malaysia International Automotive & Parts Exhibition 2023
+                </h3>
+                <p>Thu, 16/11/2023, Selangor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+		  <i>&#8594;</i>
+      </div>
+    </section>
+  </body>
+</html>

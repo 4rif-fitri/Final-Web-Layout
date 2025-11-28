@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Slider</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f3f3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .slider-container {
+      width: 90%;
+      max-width: 1000px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slider-wrapper {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .card {
+      min-width: calc(100% / 3); /* default desktop 3 card */
+      margin: 10px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      font-size: 18px;
+    }
+
+    /* Mobile responsive */
+    @media (max-width: 768px) {
+      .card {
+        min-width: 100%; /* 1 card penuh skrin */
+      }
+    }
+
+    /* Button control */
+    .btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #333;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 50%;
+      font-size: 18px;
+    }
+
+    .btn.prev { left: 10px; }
+    .btn.next { right: 10px; }
+  </style>
+</head>
+<body>
+
+  <div class="slider-container">
+    <button class="btn prev">&#10094;</button>
+    <div class="slider-wrapper" id="slider">
+      <div class="card">Card 1</div>
+      <div class="card">Card 2</div>
+      <div class="card">Card 3</div>
+      <div class="card">Card 4</div>
+      <div class="card">Card 5</div>
+      <div class="card">Card 6</div>
+    </div>
+    <button class="btn next">&#10095;</button>
+  </div>
+
+  <script>
+    const slider = document.getElementById('slider');
+    const prevBtn = document.querySelector('.prev');
+    const nextBtn = document.querySelector('.next');
+    let counter = 0;
+
+    function slide() {
+      const cardWidth = slider.querySelector('.card').offsetWidth + 20; 
+      slider.style.transform = `translateX(${-counter * cardWidth}px)`;
+    }
+
+    nextBtn.addEventListener('click', () => {
+      if (counter < slider.children.length - 1) {
+        counter++;
+        slide();
+      }
+    });
+
+    prevBtn.addEventListener('click', () => {
+      if (counter > 0) {
+        counter--;
+        slide();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      slide(); // adjust bila resize
+    });
+  </script>
+
+</body>
+</html>

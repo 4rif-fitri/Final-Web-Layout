@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events Malaysia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a id="top"></a>
+    <!-- Navigation Bar -->
+    <nav aria-label="menu">
+        <div class="desktop-menu">
+            <div class="dropdown">
+                <p>Events <span>&#9660;</span></p>
+                <div class="sub-menu">
+                    <p>All State</p>
+                    <p>By Categories</p>
+                    <p>Carnival</p>
+                    <p>Exhibition</p>
+                    <p>Conference</p>
+                    <p>Art</p>
+                    <p>Sport</p>
+                    <p>Others</p>
+                </div>
+            </div>
+            <span>|</span>
+            <div class="dropdown">
+                <p>Interest Places <span>&#9660;</span></p>
+                <div class="sub-menu">
+                    <p>All States</p>
+                    <p>By States</p>
+                    <p>Peninsular Malaysia</p>
+                    <p>West Malaysia</p>
+                </div>
+            </div>
+            <span>|</span>
+            <p>Fun Read</p>
+        </div>
+        <img src="./images/logo.png" alt="" width="150">
+        <div aria-label="dropdown-menu" class="burger">
+            <img src="./images/dropdown icon.png" alt="" width="45">
+            <div class="sub-menu">
+                <p>Sign in</p>
+                <p>Create Account</p>
+                <div class="sub-dropdown mobile">
+                    <p><span>&#9668;</span> Events</p>
+                    <div class="subsub-menu">
+                        <p>All State</p>
+                        <p>By Categories</p>
+                        <p>Carnival</p>
+                        <p>Exhibition</p>
+                        <p>Conference</p>
+                        <p>Art</p>
+                        <p>Sport</p>
+                        <p>Others</p>
+                    </div>
+                </div>
+                <div class="sub-dropdown mobile">
+                    <p><span>&#9668;</span> Interest Places</p>
+                    <div class="subsub-menu">
+                        <p>All States</p>
+                        <p>By States</p>
+                        <p>Peninsular Malaysia</p>
+                        <p>West Malaysia</p>
+                    </div>
+                </div>
+                <p class="mobile">Fun Read</p>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div class="slide">
+            <div class="slide-inner">
+                <div class="slide-item" style="background-image: url('./images/a-famosa-min.jpg');"></div>
+                <div class="slide-item" style="background-image: url('./images/fort-cornwallis-min.jpg');"></div>
+                <div class="slide-item" style="background-image: url('./images/kelam-cave.jpg');"></div>
+                <div class="slide-item" style="background-image: url('./images/kuala-koh-national-park.jpg');"></div>
+                <div class="slide-item" style="background-image: url('./images/labuan-bird-park.jpg');"></div>
+                <div class="slide-item" style="background-image: url('./images/semenggoh-nature-reserve.jpg');"></div>
+            </div>
+        </div>
+        <div class="overlay">
+            <h2>Welcome To Malaysia</h2>
+            <p>Exciting places and events for you to visit</p>
+            <div class="socials">
+                <img src="./images/Facebook.png" alt="" width="40">
+                <img src="./images/Instagram.png" alt="" width="40">
+                <img src="./images/Twitter.png" alt="" width="40">
+                <img src="./images/Youtube.png" alt="" width="40">
+            </div>
+            <a href="#bottom">
+                <img class="toBottom" src="./images/down icon.png" alt="" width="70">
+            </a>
+        </div>
+    </header>
+
+
+
+
+    <!-- Events -->
+    <section class="events">
+        <div class="heading">
+            <h2>Events</h2>
+            <p>Exciting events for you to visit</p>
+        </div>
+        <div class="slide-container">
+            <button onclick="prevEvent()">&#10094;</button>
+            <div class="slide">
+                <div class="slide-inner">
+                    <div class="slide-item">
+                        <div class="slide-img" style="background-image: url('./images/miapex1.jpg');">
+                            <div class="details">
+                                Lorem ipsum
+                                <button aria-label="Read More Btn">Read More</button>
+                            </div>
+                            <div class="desc">
+                                <p>
+                                    Malaysia International Automotive & Parts Exhibition 2023
+                                </p>
+                                <span>Thu, 16/11/2023, Selangor</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <div class="slide-img" style="background-image: url('./images/perak1.jpg');">
+                            <div class="details">
+                                Lorem ipsum
+                                <button aria-label="Read More Btn">Read More</button>
+                            </div>
+                            <div class="desc">
+                                <p>
+                                    Temasya Budaya @ Negeri Perak 2022
+                                </p>
+                                <span>Thu, 20/08/2022, Perak</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <div class="slide-img" style="background-image: url('./images/polis1.jpg');">
+                            <div class="details">
+                                Lorem ipsum
+                                <button aria-label="Read More Btn">Read More</button>
+                            </div>
+                            <div class="desc">
+                                <p>
+                                    Road March
+                                </p>
+                                <span>Sat, 30/07/2022, Kuala Lumpur</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <div class="slide-img" style="background-image: url('./images/sabah1.jpg');">
+                            <div class="details">
+                                Lorem ipsum
+                                <button aria-label="Read More Btn">Read More</button>
+                            </div>
+                            <div class="desc">
+                                <p>
+                                    Picnic @ Kulung
+                                </p>
+                                <span>Sat, 30/07/2023, Sabah</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <div class="slide-img" style="background-image: url('./images/taiping.jpg');">
+                            <div class="details">
+                                Lorem ipsum
+                                <button aria-label="Read More Btn">Read More</button>
+                            </div>
+                            <div class="desc">
+                                <p>
+                                    Taiping Global Festival and Lion Dance Competition 2022
+                                </p>
+                                <span>Tue, 27/12/2022, Kuala Lumpur</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <div class="slide-img" style="background-image: url('./images/utm1.jpg');">
+                            <div class="details">
+                                Lorem ipsum
+                                <button aria-label="Read More Btn">Read More</button>
+                            </div>
+                            <div class="desc">
+                                <p>
+                                    MJIIT Japan Day 2022
+                                </p>
+                                <span>Tue, 27/12/2022, Kuala Lumpu</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button onclick="nextEvent()">&#10095;</button>
+        </div>
+    </section>
+
+
+
+    <!-- Interest Places -->
+    <section class="places">
+        <div class="heading">
+            <h2>Interest Places</h2>
+            <p>Exciting places for you to visit</p>
+        </div>
+        <div class="slide">
+            <div class="slide-inner">
+                <div class="slide-item">
+                    <div class="slide-img" style="background-image: url('./images/a-famosa-min.jpg');">
+                        <div class="details">
+                            Lorem ipsum
+                        </div>
+                        <div class="desc">
+                            <p>
+                                A Famosa
+                            </p>
+                            <span>Melaka</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-item">
+                    <div class="slide-img" style="background-image: url('./images/fort-cornwallis-min.jpg');">
+                        <div class="details">
+                            Lorem ipsum
+                        </div>
+                        <div class="desc">
+                            <p>
+                                Fort Cornwallis
+                            </p>
+                            <span>Melaka</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-item">
+                    <div class="slide-img" style="background-image: url('./images/kelam-cave.jpg');">
+                        <div class="details">
+                            Lorem ipsum
+                        </div>
+                        <div class="desc">
+                            <p>
+                                Kelam Cave
+                            </p>
+                            <span>Kelam</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-item">
+                    <div class="slide-img" style="background-image: url('./images/kuala-koh-national-park.jpg');">
+                        <div class="details">
+                            Lorem ipsum
+                        </div>
+                        <div class="desc">
+                            <p>
+                                Kuala Koh National Park
+                            </p>
+                            <span>Kuala Koh</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-item">
+                    <div class="slide-img" style="background-image: url('./images/labuan-bird-park.jpg');">
+                        <div class="details">
+                            Lorem ipsum
+                        </div>
+                        <div class="desc">
+                            <p>
+                                Labuan Bird Park
+                            </p>
+                            <span>Labuan</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-item">
+                    <div class="slide-img" style="background-image: url('./images/semenggoh-nature-reserve.jpg');">
+                        <div class="details">
+                            Lorem ipsum
+                        </div>
+                        <div class="desc">
+                            <p>
+                                Semenggoh Nature Reserve
+                            </p>
+                            <span>Sarawak</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slide-controls">
+            <div onclick="showPlaceSlide(0)" class="dot active"></div>
+            <div onclick="showPlaceSlide(1)" class="dot"></div>
+            <div onclick="showPlaceSlide(2)" class="dot mobile"></div>
+            <div onclick="showPlaceSlide(3)" class="dot mobile"></div>
+            <div onclick="showPlaceSlide(4)" class="dot mobile"></div>
+            <div onclick="showPlaceSlide(5)" class="dot mobile"></div>
+        </div>
+    </section>
+    
+
+    <a id="bottom"></a>
+    <!-- Sign up Form -->
+    <section class="signup">
+        <div class="heading">
+            <h2>Become a Member</h2>
+        </div>
+        <div class="container">
+            <div class="head">
+                <h3>CREATE A NEW ACCOUNT</h3>
+                <p><span class="required">*</span> All fields required</p>
+            </div>
+            <div class="form">
+                <section>
+                    <div class="field">
+                        <p><span class="required">*</span>First Name</p>
+                        <input type="text" id="firstname">
+                    </div>
+                    <div class="field">
+                        <p><span class="required">*</span>Last Name</p>
+                        <input type="text" id="lastname">
+                    </div>
+                    <div class="field">
+                        <p>Date of Birth</p>
+                        <input type="date" id="date">
+                    </div>
+                    <div class="field">
+                        <p><span class="required">*</span>Gender</p>
+                        <select id="gender">
+                            <option value="">Please Select</option>
+                            <option value="M">Male</option>
+                            <option value="F">Female</option>
+                        </select>
+                    </div>
+                </section>
+                <section>
+                    <div class="field">
+                        <p><span class="required">*</span>Email Address</p>
+                        <input type="email" id="email">
+                    </div>
+                    <div class="field">
+                        <p><span class="required">*</span>Password</p>
+                        <input type="password" id="pass">
+                    </div>
+                    <div class="field">
+                        Your password must be between 8 to 20 characters in length. Your password must contain a combination of letters, numbers and at least one special character e.g. vans@123.
+                    </div>
+                    <div class="field">
+                        <p><span class="required">*</span>Confirm Password</p>
+                        <input type="password" id="confirm">
+                    </div>
+                </section>
+            </div>
+            <div class="submit-area">
+                <div>
+                    <input type="checkbox"> Sign up for the latest news
+                </div>
+                <button onclick="submit()">Create Account</button>
+            </div>
+            <div class="submit-msg">
+                Sample Text
+            </div>
+        </div>
+        <div class="toTop">
+            <a href="#top">
+                <img src="./images/down icon.png" alt="" width="70">
+            </a>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="brand">
+            <img src="./images/logo.png" alt="" width="150">
+            Explore exciting events and places across Malaysia
+        </div>
+        <div class="links">
+            <h3>Links</h3>
+            <p>Events</p>
+            <p>Interest Places</p>
+            <p>Fun Read</p>
+        </div>
+        <div class="contacts">
+            <h3>Contact Us</h3>
+            <p>hello@events.my</p>
+            <p>www.events.my</p>
+            <p>Shah Alam, Selangor, Malaysia</p>
+        </div>
+    </footer>
+
+
+
+
+
+    <!-- Copyright -->
+    <section class="copy">
+        &copy; 2024 EventsMalaysia. All Rights Reserved
+    </section>
+
+
+
+
+    <script>
+        let currentHeaderSlide = 0
+        let maxHeaderSlides = 6
+        const showHeaderSlide = (idx) => {
+            if(idx >= maxHeaderSlides){
+                currentHeaderSlide = 0
+            }else if(idx < 0){
+                currentHeaderSlide = maxHeaderSlides - 1
+            }else{
+                currentHeaderSlide = idx
+            }
+
+            const offset = `${-100 * currentHeaderSlide}vw`
+            document.querySelector('header .slide-inner').style.translate = offset
+        }
+        setInterval(()=>{
+            showHeaderSlide(currentHeaderSlide+1)
+        },1000)
+
+
+        let currentEventSlide = 0
+        let maxEventSlides = 6
+        setInterval(()=>{
+            if(window.innerWidth > 360){
+                if(maxEventSlides == 2)return
+                maxEventSlides = 2
+                showEventSlide(0)
+            }else{
+                maxEventSlides = 6
+            }
+        },500)
+        const showEventSlide = (idx) => {
+            if(idx >= maxEventSlides){
+                currentEventSlide = 0
+            }else if(idx < 0){
+                currentEventSlide = maxEventSlides - 1
+            }else{
+                currentEventSlide = idx
+            }
+
+            const offset = `${-100 * currentEventSlide}%`
+            document.querySelector('.events .slide-inner').style.translate = offset
+        }
+        const nextEvent = () => {
+            showEventSlide(currentEventSlide + 1)
+        }
+        const prevEvent = () => {
+            showEventSlide(currentEventSlide - 1)
+        }
+
+
+        let currentPlaceSlide = 0
+        let maxPlaceSlides = 6
+        setInterval(()=>{
+            if(window.innerWidth > 360){
+                if(maxPlaceSlides == 2)return
+                maxPlaceSlides = 2
+                showPlaceSlide(0)
+            }else{
+                maxPlaceSlides = 6
+            }
+        },500)
+        const showPlaceSlide = (idx) => {
+            if(idx >= maxPlaceSlides){
+                currentPlaceSlide = 0
+            }else if(idx < 0){
+                currentPlaceSlide = maxPlaceSlides - 1
+            }else{
+                currentPlaceSlide = idx
+            }
+
+            const offset = `${-100 * currentPlaceSlide}%`
+            document.querySelector('.places .slide-inner').style.translate = offset
+            document.querySelectorAll('.places .dot').forEach(d => d.classList.remove('active'))
+            document.querySelectorAll('.places .dot')[currentPlaceSlide].classList.add('active')
+        }
+
+
+
+        const submit = () => {
+            const submitMsg = document.querySelector('.submit-msg')
+
+            const firstname = document.querySelector('#firstname').value
+            const lastname = document.querySelector('#lastname').value
+            const gender = document.querySelector('#gender').value
+            const email = document.querySelector('#email').value
+            const pass = document.querySelector('#pass').value
+            const confirm = document.querySelector('#confirm').value
+
+            submitMsg.style.display = 'block'
+            submitMsg.style.border = 'none'
+            submitMsg.innerHTML = "Loading..."
+
+            setTimeout(()=>{
+
+                if(
+                    firstname.trim() == '' ||
+                    lastname.trim() == '' ||
+                    gender.trim() == '' ||
+                    email.trim() == '' ||
+                    pass.trim() == '' ||
+                    confirm.trim() == ''
+                ){
+                    submitMsg.innerHTML = "Fill in all required fields"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                if(firstname.trim().length < 5){
+                    submitMsg.innerHTML = "First Name must be at least 5 characters in length"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                if(lastname.trim().length < 5){
+                    submitMsg.innerHTML = "Last Name must be at least 5 characters in length"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                if(!/[@]/.test(email.trim())){
+                    submitMsg.innerHTML = "Email must be a valid email"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                if(pass.trim().length < 8 || pass.trim().length > 20){
+                    submitMsg.innerHTML = "Password must be between 8 to 20 characters in length"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                if(!/[A-Za-z]/g.test(pass.trim())){
+                    submitMsg.innerHTML = "Password must contain letters"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                if(!/\d/g.test(pass.trim())){
+                    submitMsg.innerHTML = "Password must contain numbers"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                if(!/[!@#$%^&*()\-_+={}\[\]:;"'|\\<>.,?/]/g.test(pass.trim())){
+                    submitMsg.innerHTML = "Password must contain at least one special character"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                if(pass.trim() != confirm.trim()){
+                    submitMsg.innerHTML = "Passwords must be the same"
+                    submitMsg.style.border = '5px solid red'
+                    return
+                }
+
+                submitMsg.innerHTML = "Account create request sent!"
+                submitMsg.style.border = '5px solid green'
+
+            },1000)
+        }
+
+
+        document.querySelectorAll('.desktop-menu p').forEach(link => link.addEventListener('click',()=>window.location.reload()))
+    </script>
+</body>
+</html>

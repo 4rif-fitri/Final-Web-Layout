@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style>
+		*{padding: 0;margin: 0;box-sizing: border-box;}
+		body
+		{
+			height: 100vh;
+			background-color: lightskyblue;
+			display: flex;
+		}
+		.card-container{
+			width: 100%;
+			height: 40%;
+			margin: auto;
+			/* background-color: lightcoral; */
+			overflow: hidden;
+		}
+		.card-warper{
+			height: 100%;
+			display: flex;
+			/* transform: translate(-15%); */
+		}
+		.item{
+			min-width: calc(100vw / 3);
+			height: 100%;
+			/* background-color: lightgreen; */
+			/* border: 1px solid black; */
+		}
+		.content{
+			height: 100%;
+			
+		}
+	</style>
+</head>
+<body>
+	<div class="card-container">
+		<div class="card-warper">
+			<div class="item">
+				<div class="content" style="background: url(./images/utm1.jpg);">
+
+					<div class="dec">
+						<h4>Lorem, ipsum.</h4>
+						<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, dicta!</p>
+					</div>
+				</div>
+			</div>
+			<div class="item">
+				<div class="content" style="background: url(./images/utm1.jpg) no-repeat center center;background-size: contain;">
+
+				</div>
+			</div>
+			<div class="item">
+				<div class="content" style="background: url(./images/utm1.jpg) no-repeat center center;background-size: contain;">
+
+				</div>
+			</div>
+			<div class="item">
+				<div class="content" style="background: url(./images/utm1.jpg) no-repeat center center;background-size: contain;">
+
+				</div>
+			</div>
+			<div class="item">
+				<div class="content" style="background: url(./images/utm1.jpg) no-repeat center center;background-size: contain;">
+
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

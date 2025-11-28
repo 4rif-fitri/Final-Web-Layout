@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style>
+		*{padding: 0;margin: 0;box-sizing: border-box;}
+		body{
+			height: 100vh;
+			background-color: lightblue;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+		.card-container{
+			width: 40rem;
+			overflow: hidden;
+		}
+		.card-wrapper{
+			display: flex;
+		}
+		.crad-item{
+			min-width: calc(100% / 3);
+			height: 20rem;
+			background-color: #000;
+			border: 1px solid white;
+		}
+
+		@media (width < 600px) {
+		.card-container{
+			width: 20rem;
+			overflow: hidden;
+		}
+			.crad-item{
+			min-width: 100%;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="card-container">
+		<div class="card-wrapper">
+			<div class="crad-item"></div>
+			<div class="crad-item"></div>
+			<div class="crad-item"></div>
+			<div class="crad-item"></div>
+		</div>
+	</div>
+</body>
+</html>

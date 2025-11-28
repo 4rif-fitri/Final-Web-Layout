@@ -1,0 +1,128 @@
+*{padding: 0;margin: 0;box-sizing: border-box;}
+body{
+	background-color: lightgoldenrodyellow;
+	font-family: Arial, Helvetica, sans-serif;
+}
+header{
+	width: 100vw;
+	height: 4rem;
+	background-color: #fff;
+	border: 4px solid black;
+	display: flex;
+	justify-content: space-between;
+}
+.nav_link{
+	height: 100%;
+	list-style: none;
+	display: flex;
+	align-items: center;
+}
+.nav_link > li, .sub_menu-1 > li{
+	 white-space: nowrap; /* ! */
+	padding: 1rem;
+	position: relative;
+}
+.nav_link > li:hover, .sub_menu-1 > li:hover{
+	background-color: #000;
+	color: #fff;
+}
+.nav_link > li:hover > .sub_menu{
+	display: block;
+}
+.sub_menu{
+	display: none;
+	list-style: none;
+	position: absolute;
+	color: #000;
+	background-color: #fff;
+	border: 4px solid black;
+	box-shadow: 4px 4px 0px black;
+}
+.sub_menu > li:hover{
+	background-color: #000;
+	color: #fff;
+}
+.sub_menu > li{
+	padding: 1rem;
+}
+.sub_menu > li:hover >ul{
+	display: block;
+}
+.sub_menu-1{
+	display: none;
+	list-style: none;
+	position: absolute;
+	color: #000;
+	background-color: #fff;
+	border: 4px solid black;
+	box-shadow: 4px 4px 0px black;
+}
+.nav_burger{
+	position: relative;
+}
+.sub_menu_bur{
+		display: none;
+	list-style: none;
+	color: #000;
+	background-color: #fff;
+	border: 4px solid black;
+	box-shadow: 4px 4px 0px black;
+	position: absolute;
+	top: 80%;
+	left: -230%;
+}
+.nav_burger li:hover{
+	background-color: #000;
+	color: #fff;
+}
+.nav_burger:hover > ul{
+	display: block;
+}
+.sub_menu_bur > li,.sub_menu_bur > li ul li{
+		 white-space: nowrap; /* ! */
+	padding: 1rem;
+}
+.sub_menu_bur > li:hover > ul, .sub_menu_bur-2 li:hover > ul{
+	display: block;
+}
+.sub_menu_bur-2{
+	position: absolute;
+	display: none;
+	list-style: none;
+	color: #000;
+	background-color: #fff;
+	border: 4px solid black;
+	box-shadow: 4px 4px 0px black;
+	left: -80%; 
+	top: 40%;
+}
+.sub_menu_bur-3{
+		position: absolute;
+	display: none;
+	list-style: none;
+	color: #000;
+	background-color: #fff;
+	border: 4px solid black;
+	box-shadow: 4px 4px 0px black;
+	left: 0;
+}
+.sub_menu_bur-2 > li{
+			 white-space: nowrap; /* ! */
+	padding: 1rem;
+}
+.mobile{
+	display: none;
+}
+.nav_logo{
+	display: flex;
+	justify-content: center;
+	width: 100%;
+}
+@media (width <= 360px) {
+	.destop{
+		display: none;
+	}
+	.mobile{
+	display: block;
+}
+}

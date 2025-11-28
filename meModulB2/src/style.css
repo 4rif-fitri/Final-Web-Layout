@@ -1,0 +1,276 @@
+*{padding: 0;margin: 0;box-sizing: content-box;}
+body{
+	min-width: 100vw;
+	overflow-x: hidden;
+}
+nav{
+	height: 3rem;
+	/* background-color: lightgoldenrodyellow; */
+	box-shadow: 0 0 2px .5px black;
+	display: flex;
+	justify-content: space-between;
+	position: fixed;
+	width: 100vw;
+	background-color: #fff;
+	z-index: 2;
+}
+nav .link{
+	width: 100%;
+	height: 100%;
+	/* background-color: lightblue; */
+}
+nav .link ul{
+	height: 100%;
+	background-color: #eeeee7;
+	display: flex;
+}
+nav .link li{
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	list-style: none;
+	padding-left: 1rem;
+	padding-right: 1rem;
+	position: relative;
+}
+.nav-logo{
+	height: 100%;
+}
+.nav-logo img{
+	height: 100%;
+}
+.nav-ham {
+	height: 100%;
+}
+.nav-ham img{
+	height: 100%;
+}
+.sub-menu{
+display: none;
+	position: absolute;
+	top: 90%;
+	left: 0%;
+	flex-wrap: wrap;
+}
+.sub-menu > li{
+	background-color: #eeeee7;
+	width: 8rem;
+}
+.sub-sub-menu{
+display: none;
+	background-color: lightblue;
+	height: max-content;
+	position: absolute;
+	top: 0;
+	left: 100%;
+	flex-wrap: wrap;
+}
+.sub-sub-menu > li{
+	background-color: #eeeee7;
+	width: 10rem;
+}
+nav .link > ul ul{
+	display: none;
+}
+.link-list:hover, .sub-menu li:hover{
+	background-color: lightblue;
+}
+.link-list:hover > ul,.sub-menu li:hover > ul{
+	display: block;
+	animation: drop 0.09s;
+}
+.nav-ham img{
+	position: relative;
+}
+.nav-ham > ul{
+	top: 6%;
+	display: none;
+	position: absolute;
+	width: 11rem;
+	right: 0;
+}
+.nav-ham ul > li{
+	list-style: none;
+	height: 2rem;
+	padding: 0.5rem;
+	display: flex;
+	align-items: center;
+}
+.nav-ham:hover > ul{
+	display: block;
+	background-color: #eeeee7;
+}
+.nav-ham ul li:hover{
+	background-color: lightblue;
+}
+.ham-sub-sub{
+	position: relative;	
+}
+.ham-sub-sub > ul{
+	display: none;
+	position: absolute;
+	right: 100%;
+	top: 0;
+}
+.ham-sub-sub ul li{
+	width: 10rem;
+}
+.ham-sub-sub:hover > ul{
+	display: block;
+	background-color: #eeeee7;
+	animation: drop .3s;
+}
+.ham-sub-sub-sub > ul{
+	left: 0;
+	background-color: #eeeee7;
+	display: none;
+	position: absolute;
+	top: 100%;
+}
+.ham-sub-sub-sub:hover > ul{
+	display: block;
+	/* animation: drop .3s; */
+
+}
+@keyframes drop {
+	from{
+		height: 0%;
+	}to{
+		height: 100%;
+	}
+}
+
+.banner{
+	width: 100%;
+	height: 500px;
+}
+.banner-container{
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+	position: relative;
+}
+.banner-warrper{
+	height: 100%;
+	display: flex;
+}
+.banner-item{
+	height: 100%;
+	min-width: 100vw;
+}
+.banner-item img{
+	height: 100%;
+	width: 100%;
+	object-fit: cover;
+	filter: brightness(0.4);
+}
+.banner-text{
+	margin-top: 3rem;
+	position: absolute;
+	height: 100%;
+	width: 100%;
+	z-index: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.text{
+	position: absolute;
+	color: #fff;
+	text-align: center;
+	animation: gayang 3s infinite;
+}
+.banner-icon{
+	position: absolute;
+	left: 10px;
+	bottom: 50px;
+}
+.banner-icon img{
+	height: 3rem;
+}
+
+
+.event{
+	position: relative;
+	width: 100vw;
+	height: 50vh;
+	margin-top: 4rem;
+	margin-bottom: 4rem;
+	/* background-color: lightblue; */
+}
+.event-container{
+	height: 100%;
+	width: 100vw;
+	/* background-color: lightgoldenrodyellow; */
+	display: grid;
+	grid-template-rows: 1fr 5fr;
+	overflow: hidden;
+	position: relative;
+}
+.event-text{
+	text-align: center;
+	width: 100vw;
+}
+.event-warrper{
+	height: 100%;
+	display: flex;
+}
+.event-item{
+	min-width: calc(100vw / 3);
+	height: 100%;
+	/* background-color: lightgreen; */
+	/* border: 1px solid black; */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.item-img{
+	height: 100%;
+	max-width: 250px;
+	min-width: calc(100% / 3);
+	background-color: lightblue;
+	
+}
+.item-img img{
+	height: 100%;
+	width: 100%;
+}
+.event-container button{
+	position: absolute;
+	width: 50px;
+	height: 50px;
+	top: 12rem;
+	font-size: 2rem;
+}
+.kanan{
+	left: 2%;
+}
+.kiri{
+	right: 3%;
+}
+
+@keyframes gayang {
+	0%{
+		transform: rotate(20deg);
+	}25%{
+		transform: rotate(-20deg);
+	}50%{
+		transform: rotate(20deg);
+	}
+}
+@media screen and (max-width:360px) {
+	.link{
+		display: none;
+	}
+	.nav-logo{
+		display: flex;
+		margin: auto;
+	}
+	.banner-icon img{
+		height: 2rem;
+	}
+	.event-item{
+		min-width: 100%;
+	}
+}

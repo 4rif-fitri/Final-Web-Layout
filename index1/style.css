@@ -1,0 +1,130 @@
+*{padding: 0;margin: 0;box-sizing: border-box;}
+body{
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+	height: 4rem;
+	background-color: lightgoldenrodyellow;
+	border-top: 2px solid black;
+	border-bottom: 2px solid black;
+}
+nav{
+	height: 100%;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+}
+.link{
+	display: flex;
+}
+.link > p {
+	height: 100%;
+	display: flex;
+	align-items: center;
+	padding: 1.5rem;
+	border-right: 2px solid black;
+	cursor: pointer;
+	position: relative;
+}
+.link > p:hover{
+	background-color: rgb(104, 104, 104);
+	color: #fff;
+}
+.subLink{
+	position: absolute;
+	top: 4rem;
+	background-color: lightgoldenrodyellow;
+	padding: 1.5rem;
+	display: none;
+}
+section{
+	margin: 1rem;
+}
+.thimmil{
+	height: 23rem;
+	overflow: hidden;
+	/* background-color: lightblue; */
+	position: relative;
+
+}
+.thimmilWraaper{
+	height: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column;
+}
+.thimmilItem{
+	height: 100%;
+	width: calc(100% / 3);
+	/* border: 1px solid black; */
+	display: flex;
+	justify-content: center;
+}
+.thimmilItem .item{
+	height: 100%;
+	background-repeat: no-repeat;
+	width: 17rem;
+	background-color: #fff;
+	background-size: cover;
+	background-position: center;
+	position: relative;
+	border: 2px solid black;
+	box-shadow: 5px 5px 0px black;
+}
+.dec{
+	background-color: rgba(0, 0, 0, 0.5);
+	width: 100%;
+	bottom: 0;
+	position: absolute;
+	color: #fff;
+	padding: 0.5rem;
+}
+.more{
+	opacity: 0;
+	height: 100%;
+	width: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	position: absolute;
+	display: grid;
+	place-content: center;
+	color: #fff;
+	gap: 1rem;
+}
+.more button{
+	border: 2px solid black;
+	background-color: lime;
+	padding: 0.2rem;
+}
+.thimmilItem .item:hover > .more{
+	opacity: 1;
+}
+.thimmil > button{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 3rem;
+	height: 3rem;
+	border-radius: 50%;
+	position: absolute;
+	top: 50%;
+	z-index: 100;
+}
+.kiri,.kanan{
+	font-size: 1.5rem;
+}
+.kiri p{
+	transform: rotate(180deg);
+	z-index: 200;
+}
+.kanan{
+	right: 0;
+}
+.kiri:active,.kanan:active{
+	background-color: palegoldenrod;
+}
+
+@media (width<=360px) {
+	.thimmilItem{
+		width: 100%;
+	}
+}

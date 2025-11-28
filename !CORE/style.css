@@ -1,0 +1,565 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,body{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: beige;
+}
+img{
+    user-select: none;
+}
+
+
+
+/* Navigation Styles */
+nav{
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    box-shadow: 2px 2px 10px 1px rgba(0,0,0,0.7);
+    z-index: 999;
+}
+nav .desktop-menu{
+    width: 45px;
+}
+nav .desktop-menu *{
+    display: none;
+}
+nav .burger p{
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+}
+nav .burger{
+    cursor: pointer;
+}
+nav .burger p:hover{
+    background-color: gray;
+    color: white;
+}
+nav .burger span{
+    font-size: 12px;
+}
+nav .burger,mobile
+nav .burger .sub-dropdown{
+    position: relative;
+}
+nav .burger .sub-menu,
+nav .burger .subsub-menu{
+    position: absolute;
+    background-color: white;
+    box-shadow: 2px 2px 10px 1px rgba(0,0,0,0.7);
+    right: 0;
+    transition: .2s ease-in-out;
+    pointer-events: none;
+    opacity: 0;
+}
+nav .burger:hover .sub-menu,
+nav .burger .sub-dropdown:hover .subsub-menu{
+    pointer-events: all;
+    opacity: 1;
+}
+nav .burger .subsub-menu{
+    right: 100%;
+    top: 0;
+}
+
+
+
+/* Header Styles */
+header{
+    height: 400px;
+    display: grid;
+}
+header *{
+    grid-area: 1/1/2/2;
+}
+header .slide{
+    overflow: hidden;
+    transition: .2s ease-in-out;
+    height: 100%;
+}
+header .slide-inner{
+    height: 100%;
+    display: flex;
+    transition: .2s ease-in-out;
+}
+header .slide-item{
+    min-width: 100vw;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+header .overlay{
+    background-color: rgba(0,0,0,0.7);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 10px;
+}
+header .socials{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    margin: 10px;
+}
+header .socials img{
+    transition: .2s ease-in-out;
+    cursor: pointer;
+}
+header .socials img:hover{
+    scale:1.2;
+}
+.toBottom{
+    display: none;
+}
+
+
+
+
+
+/* Section Styles */
+section{
+    padding: 10px;
+}
+section .heading{
+    text-align: center;
+}
+
+
+
+/* Events */
+.events .slide-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+.events .slide-container button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 36px;
+}
+.events .slide-container button:hover{
+    scale:1.2;
+}
+.events .slide{
+    flex:1;
+    overflow: hidden;
+}
+.events .slide-inner{
+    display: grid;
+    grid-template-columns: 100% 100% 100% 100% 100% 100%;
+    transition: .2s ease-in-out;
+}
+.events .slide-item{
+    min-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.events .slide-img{
+    width: 250px;
+    height: 350px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+
+}
+.events .details, .events .desc{
+    background-color: rgba(0,0,0,0.7);
+    color: white;
+    padding: 10px;
+}
+.events .details{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: .2s ease-in-out;
+}
+.events .desc{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.events .desc p{
+    font-weight: bold !important;
+}
+.events .desc span{
+    font-size: 14px;
+}
+.events .details:hover{
+    opacity: 1;
+}
+.events .details button{
+    background-color: green;
+    padding: 5px 10px;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: .2s ease-in-out;
+}
+.events .details button:hover{
+    background-color: rgb(61, 163, 61);
+    scale:1;
+}
+
+
+
+
+
+
+
+
+/* Interest Places Styles */
+.places .slide{
+    flex:1;
+    overflow: hidden;
+    margin-top: 15px;
+}
+.places .slide-inner{
+    display: grid;
+    grid-template-columns: 100% 100% 100% 100% 100% 100%;
+    transition: .2s ease-in-out;
+}
+.places .slide-item{
+    min-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.places .slide-img{
+    width: 250px;
+    height: 350px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+
+}
+.places .details, .places .desc{
+    background-color: rgba(0,0,0,0.7);
+    color: white;
+    padding: 10px;
+}
+.places .details{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: .2s ease-in-out;
+}
+.places .details:hover{
+    opacity: 1;
+}
+.places .slide-controls{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+.places .dot{
+    width: 15px;
+    height: 15px;
+    background-color: gray;
+    transition: .2s ease-in-out;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.places .active{
+    background-color: rgb(104, 104, 207);
+}
+.places .desc{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.places .desc p{
+    font-weight: bold !important;
+}
+.places .desc span{
+    font-size: 14px;
+}
+
+
+
+
+/* Signup Styles */
+.signup .container{
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 2px 2px 10px 1px rgba(0,0,0,0.7);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+.signup .required{
+    color: red;
+}
+.signup section{
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+.signup .field{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.field input, .field select{
+    padding: 5px;
+}
+.submit-area{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.submit-area button{
+    width: fit-content;
+    padding: 5px 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: green;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    transition: .2s ease-in-out;
+    cursor: pointer;
+}
+.submit-area button:hover{
+    background-color: rgb(63, 156, 63);
+}
+.signup .toTop{
+    display: flex;
+    justify-content: end;
+}
+.signup .toTop img{
+    background-color: rgb(104, 104, 207);
+    transition: .2s ease-in-out;
+    border-radius: 50%;
+    rotate: 180deg;
+}
+.signup .toTop img:hover{
+    background-color: rgb(123, 123, 206);
+}
+.signup .submit-msg{
+    padding: 10px;
+    text-align: center;
+    border: 5px solid orange;
+    margin-top: 20px;
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+/* Footer Styles */
+footer{
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+}
+footer .contacts{
+    grid-area: 2 / span 2;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+footer .contacts h3{
+    text-align: center;
+}
+footer div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+footer .links{
+    align-items: center;
+    justify-content: center;
+}
+footer p:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+/* Copyright Styles */
+.copy{
+    text-align: center;
+    font-size: 12px;
+    background-color: white;
+    padding: 20px;
+}
+
+
+
+
+
+/* Responsive Styles */
+@media only screen and (min-width:361px){
+    nav .desktop-menu{
+        width: fit-content;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    nav .desktop-menu p{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding: 10px;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+    }
+    nav .desktop-menu p:hover{
+        background-color: gray;
+        color: white;
+    }
+    nav .desktop-menu span{
+        font-size: 12px;
+    }
+    nav .desktop-menu *{
+        display: block;
+    }
+    nav .desktop-menu .dropdown{
+        position: relative;
+    }
+    nav .desktop-menu .sub-menu{
+        position: absolute;
+        left: 0;
+        background-color: white;
+        box-shadow: 2px 2px 10px 1px;
+        pointer-events: none;
+        opacity: 0;
+        transition: .2s ease-in-out;
+    }
+    nav .desktop-menu .dropdown:hover .sub-menu{
+        pointer-events: all;
+        opacity: 1;
+    }
+    nav .burger .mobile{
+        display: none;
+    }
+
+
+    header{
+        height: 600px;
+    }
+    header h2{
+        font-size: 36px;
+        animation: enlarge 1s linear infinite alternate;
+    }
+    header p{
+        font-size: 20px;
+        margin-top: 15px;
+        animation: wobble .75s linear alternate infinite;
+    }
+    .toBottom{
+        display: block;
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        margin: 20px;
+        background-color: rgb(86, 86, 192);
+        transition: .2s ease-in-out;
+        border-radius: 50%;
+    }
+    .toBottom:hover{
+        background-color: rgb(123, 123, 206);
+    }
+    @keyframes enlarge{
+        0%{scale:1}
+        100%{scale:1.2}
+    }
+    @keyframes wobble{
+        0%{rotate: 5deg;}
+        100%{rotate: -5deg}
+    }
+
+
+
+    section .heading{
+        padding: 20px;
+        text-align: left;
+    }
+    section .heading h2{
+        font-size: 28px;
+    }
+    .events .slide-inner, .places .slide-inner{
+        grid-template-columns: calc(100%/3) calc(100%/3) calc(100%/3) calc(100%/3) calc(100%/3) calc(100%/3);
+    }
+    .places .slide-controls .mobile{
+        display: none;
+    }
+
+
+
+
+    .signup .form{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+
+    footer{
+        padding: 20px;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    footer .contacts{
+        grid-area:auto;
+    }
+    footer .contacts h3{
+        text-align: left;
+    }
+    footer .links{
+        align-items: start;
+        justify-content: start;
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
